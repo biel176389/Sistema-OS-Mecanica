@@ -1,0 +1,11 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Acesso bloqueado por padrão. As permissões por perfil serão
+    // habilitadas após a criação dos primeiros usuários e documentos de perfil.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
