@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Sistema de gerenciamento de Ordens de Serviço da Mecânica">
+  <title>Sistema de O.S. | Mecânica</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section id="login-view" class="login-layout">
+      <div class="brand-panel">
+        <div class="brand-mark">OS</div>
+        <p class="eyebrow">GESTÃO DE MANUTENÇÃO</p>
+        <h1>Ordens de Serviço<br><span>da Mecânica</span></h1>
+        <p class="brand-description">Solicitações, execução e acompanhamento da manutenção em um só lugar.</p>
+        <div class="brand-footer">Sistema interno • Acesso autorizado</div>
+      </div>
+      <div class="login-panel">
+        <form id="login-form" class="login-card">
+          <div class="mobile-brand">SISTEMA DE O.S. · MECÂNICA</div>
+          <p class="eyebrow">BEM-VINDO</p>
+          <h2>Acesse sua conta</h2>
+          <p class="muted">Entre com seu e-mail e senha corporativos.</p>
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="username" placeholder="nome@empresa.com" required>
+          <label for="password">Senha</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+          <p id="login-error" class="form-message" role="alert" aria-live="polite"></p>
+          <button id="login-button" type="submit">Entrar no sistema</button>
+          <p class="login-note">O acesso é criado pelo administrador do sistema.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="app-view" class="app-view hidden">
+      <header class="topbar">
+        <a class="topbar-brand" href="./"> <span class="brand-mark small">OS</span><span>O.S. <b>Mecânica</b></span></a>
+        <div class="topbar-user"><span id="user-email"></span><button id="logout-button" class="button-secondary" type="button">Sair</button></div>
+      </header>
+      <div class="welcome-wrap">
+        <p class="eyebrow">PAINEL DE MANUTENÇÃO</p>
+        <h1>Bem-vindo ao Sistema de O.S.</h1>
+        <p class="muted">A base do sistema está conectada. As próximas etapas vão liberar os módulos conforme seu perfil de acesso.</p>
+        <div class="module-grid">
+          <article class="module-card"><span class="module-icon">＋</span><h3>Solicitações</h3><p>Abertura e acompanhamento de ordens de serviço.</p><span class="module-status">Módulo em preparação</span></article>
+          <article class="module-card"><span class="module-icon">⚙</span><h3>Execução</h3><p>Distribuição, início, apontamento e conclusão dos serviços.</p><span class="module-status">Módulo em preparação</span></article>
+          <article class="module-card"><span class="module-icon">▦</span><h3>Equipamentos</h3><p>Cadastro de setores, máquinas e componentes.</p><span class="module-status">Módulo em preparação</span></article>
+          <article class="module-card"><span class="module-icon">▤</span><h3>Relatórios</h3><p>Indicadores e histórico das manutenções.</p><span class="module-status">Módulo em preparação</span></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
