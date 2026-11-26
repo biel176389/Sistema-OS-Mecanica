@@ -41,14 +41,18 @@
         <div class="topbar-user"><span id="user-email"></span><button id="logout-button" class="button-secondary" type="button">Sair</button></div>
       </header>
       <div class="welcome-wrap">
+        <div id="profile-error" class="form-message hidden" role="alert" aria-live="polite"></div>
+        <div id="welcome-content" class="hidden">
         <p class="eyebrow">PAINEL DE MANUTENÇÃO</p>
-        <h1>Bem-vindo ao Sistema de O.S.</h1>
+        <h1>Bem-vindo, <span id="user-name"></span>!</h1>
+        <p class="muted">Perfil de acesso: <strong id="user-roles"></strong></p>
         <p class="muted">A base do sistema está conectada. As próximas etapas vão liberar os módulos conforme seu perfil de acesso.</p>
         <div class="module-grid">
           <article class="module-card"><span class="module-icon">＋</span><h3>Solicitações</h3><p>Abertura e acompanhamento de ordens de serviço.</p><span class="module-status">Módulo em preparação</span></article>
           <article class="module-card"><span class="module-icon">⚙</span><h3>Execução</h3><p>Distribuição, início, apontamento e conclusão dos serviços.</p><span class="module-status">Módulo em preparação</span></article>
           <article class="module-card"><span class="module-icon">▦</span><h3>Equipamentos</h3><p>Cadastro de setores, máquinas e componentes.</p><span class="module-status">Módulo em preparação</span></article>
           <article class="module-card"><span class="module-icon">▤</span><h3>Relatórios</h3><p>Indicadores e histórico das manutenções.</p><span class="module-status">Módulo em preparação</span></article>
+        </div>
         </div>
       </div>
     </section>
