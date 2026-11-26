@@ -2,8 +2,15 @@ rules_version = '2';
 
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Acesso bloqueado por padrão. As permissões por perfil serão
-    // habilitadas após a criação dos primeiros usuários e documentos de perfil.
+    // Cada usuário autenticado pode consultar somente o próprio perfil.
+    // A criação e a alteração de perfis ficam restritas ao administrador
+    // pelo Console até a implementação de um fluxo administrativo seguro.
+    match /usuarios/{userId} {
+      allow get: if request.auth != null && request.auth.uid == userId;
+      allow list, create, update, delete: if false;
+    }
+
+    // Nenhuma outra coleção está liberada nesta etapa.
     match /{document=**} {
       allow read, write: if false;
     }
